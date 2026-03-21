@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./server
+    ports:
+      - '8086:8086'
+    env_file:
+      - ./server/config/config.env
+    networks:
+      - my-app-network
+    volumes:
+      - backend-logs:/app/logs
+
+  frontend:
+    build: ./client
+    ports:
+      - '3000:3000'
+    networks:
+      - my-app-network
+
+networks:
+  my-app-network:
+    driver: bridge
+
+volumes:
+  backend-logs:

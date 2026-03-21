@@ -4,7 +4,9 @@ let socket = null;
 export const connectSocket = (userId)=>{
 socket = io(import.meta.env.MODE === 'development' ? "http://localhost:8086": '/',{
     query:{userId},
+    
 })
+window.my_socket = socket;
 return socket;
 }
 

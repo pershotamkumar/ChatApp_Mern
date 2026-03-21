@@ -6,7 +6,6 @@ import { v2 as cloudinary } from 'cloudinary';
 
 export const login = CatchAsyncError(async (req, res, next) => {
   const { email, password } = req.body || {};
- 
 
   if (!email || !password) {
     return res.status(400).json({ message: "Email and password required" });
@@ -29,7 +28,7 @@ export const login = CatchAsyncError(async (req, res, next) => {
   }
 
   generate_jwbtoken(user, "User Login Successfully!", 201, res);
-});
+}); 
 
 export const SignUp = CatchAsyncError(async (req, res, next) => {
   const { Fullname, Email, Password } = req.body;

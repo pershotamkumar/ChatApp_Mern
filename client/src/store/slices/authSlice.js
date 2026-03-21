@@ -72,7 +72,7 @@ export const updateProfile = createAsyncThunk("/user/updateProfile",async(data,t
          thunkAPI.rejectWithValue(error?.response?.message?.data);
     }
     
-})
+}) 
 
 const authSlice = createSlice({
     name:"auth",

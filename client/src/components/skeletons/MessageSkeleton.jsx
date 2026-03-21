@@ -1,6 +1,6 @@
 const MessageSkeleton = () => {
   const skeletonMessages = Array(6).fill(null); 
-  return 
+  return
   <div className="flex-1 overflow-y-auto p-4 space-y-2">
   {
     skeletonMessages.map((_,index)=>{

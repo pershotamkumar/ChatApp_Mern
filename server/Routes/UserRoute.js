@@ -10,4 +10,4 @@ router.get('/me',IsAuthenticated,getuser);
 router.put('/update-profile',IsAuthenticated,UpdateProfile);
 
 export default router;
-  
+   

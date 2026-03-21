@@ -11,6 +11,7 @@ import MessageRouter from "./Routes/MessageRoute.js";
 const app = express();
 config({path:"config/config.env"});
 //middlwere
+dotenv.config();
 app.use(cors({origin:process.env.Frontend_Url,credentials:true, methods:["GET","POST","PUT","DELETE"]}));
 app.use(cookieParser())
 app.use(express.json());

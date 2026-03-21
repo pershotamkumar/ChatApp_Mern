@@ -13,8 +13,9 @@ const port = process.env.Port || 8086;
 const server = http.createServer(app); 
 initSocket(server);
 
-server.listen(port, (req, res) => {
 
+
+server.listen(port, (req, res) => {
   console.log("Server is running on port:" + port);
 
 });
